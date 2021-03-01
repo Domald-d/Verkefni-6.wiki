@@ -14,3 +14,5 @@ Stýripinni
 Brauðbretti
 Vírar
 
+til að fá joystick til að virka eru arduino tengingar sameinaðar á eitt brauðbretti og samtengdar með plús og jörð/mínus og analog 01
+
